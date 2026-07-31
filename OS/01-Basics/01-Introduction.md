@@ -56,6 +56,60 @@
 ---
 
 
+
+##  Definition & Role
+- OS acts as an **intermediary** between hardware and user, preventing direct hardware access.  
+- Provides a **convenient and efficient environment** for executing programs.  
+- Always running in the background, managing CPU, memory, I/O devices, and storage.  
+
+---
+
+##  Goals of OS
+### Primary Goals
+- User convenience (easy interface)  
+- Program execution support  
+- Resource management (CPU, memory, disk, I/O)  
+- Security (protecting data and system)  
+
+### Secondary Goals
+- Efficient resource utilization  
+- Reliability and robustness  
+
+---
+
+##  Components
+- **Shell:** Outermost layer, handles user interaction.  
+- **Kernel:** Core component, manages low-level operations (processes, memory, devices).  
+
+---
+
+##  Common Operating Systems
+- **Windows:** Personal computing, business, gaming  
+- **macOS:** Creative industries, professional use  
+- **Linux:** Servers, programming, tech enthusiasts  
+- **Unix:** Servers, research, academic environments  
+
+---
+
+##  Applications of OS
+- Platform for application programs  
+- Manages input/output devices  
+- Supports multitasking and memory management  
+- Provides security through authorization  
+
+---
+
+##  Choosing an OS
+- **Price:** Free (Linux) vs paid (Windows, macOS)  
+- **Accessibility:** Ease of use varies (macOS easier, Linux more complex)  
+- **Compatibility:** Some OS support more applications  
+- **Security:** Depends on configuration, updates, and usage  
+
+---
+
+
+
+
 ## Overview
 
 ## Key Concepts
